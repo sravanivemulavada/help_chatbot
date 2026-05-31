@@ -1,0 +1,24 @@
+
+#python cache
+__pycache__/
+
+#streamlit cache
+.streamlit/
+
+#ollama cache
+.ollama/
+
+#ollama model
+models/
+
+#ollama model
+models/
+
+#virtual environment
+ollamabot/
+
+# DALL-E generated images
+generated_images/
+
+# RAG vector store (Chroma)
+chroma_1pdf/
